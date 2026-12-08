@@ -1,0 +1,4 @@
+Lab 8 Answers
+
+1
+The app isn't the only way data gets in and the data didn't go through the app checks in part 5, the app can have bugs also and there could be more than one app, so the database checks every row no matter where it comes from.
