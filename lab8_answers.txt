@@ -2,3 +2,12 @@ Lab 8 Answers
 
 1
 The app isn't the only way data gets in and the data didn't go through the app checks in part 5, the app can have bugs also and there could be more than one app, so the database checks every row no matter where it comes from.
+
+2 
+003 already ran, the task table exists everywhere and if I secretly change 003 nobody runs it again because it already exists. if I add 004(a new step) everyone runs it.
+
+3
+every task has project_id , the number says which project it belongs to and this number must match a real project, it stops adding a task to a project that doesnt exist and deleting a project that still has tasks.
+
+4
+Q7 was hard for me to understand bcs with normal JOIN Someday just disappears and doesnt show 0 with LEFT JOIN every project stays so Someday shows 0.
